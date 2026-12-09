@@ -15,7 +15,7 @@
 
 I'm **Agambir Singh Jammu**, a B.Tech Computer Science Engineering student specializing in **AI & Machine Learning** at **SRM Institute of Science and Technology (SRMIST)**. I build **agentic AI systems, industry CAE tooling, web and desktop applications, and embedded IoT hardware**, taking projects from local prototypes to deployed products.
 
-Right now I'm building **MeshMend** (an AI-assisted finite-element mesh healing app for **Renault Nissan Technology & Business Centre India**) alongside **PulseNotch** and **Agent Nexus** for Windows, and leading corporate initiatives as **Corporate Lead** at **HackerRank Campus Crew, SRMIST**.
+Right now I'm building **MeshMend** (an AI-assisted finite-element mesh healing app for **Renault Nissan Technology & Business Centre India**) alongside **PulseNotch** and **Agent Nexus** for Windows, and leading club strategy and industry initiatives as **Vice President** at **HackerRank Campus Crew, SRMIST**.
 
 <table width="100%">
   <tr>
@@ -80,7 +80,7 @@ More of my code is on [GitHub](https://github.com/SinghAgambir05).
 
 | Role / Deliverable | Organization / Venue | Highlights |
 | :--- | :--- | :--- |
-| **Corporate Lead** | HackerRank Campus Crew, SRMIST · *Aug 2026 – Present* | Promoted from Technical Member; leads industry-facing initiatives for the campus coding community |
+| **Vice President** | HackerRank Campus Crew, SRMIST · *2026 – Present* | Promoted from Corporate Lead (formerly Technical Member); leads club operations, strategy, and industry-facing initiatives for the campus coding community |
 | **Business Domain Intern** | EdvioniX · *Aug 2026 – Oct 2026* | Business domain operations and product workflow execution |
 | **AI/ML Intern** | Corizo · *Aug 2025 – Oct 2025* | Applied machine learning workflows and model experimentation |
 | **Contributor & Member** | NASSCOM · Directorate of Student Affairs (DSA), SRMIST | Industry use-case contributor and campus student affairs member |
