@@ -6,8 +6,8 @@
     </style>
   </defs>
   <rect width="900" height="128" rx="16" fill="#2DD4BF"/>
-  <text x="32" y="54" class="font" font-size="24" font-weight="800" fill="#14171D">Build something real on the edge.</text>
-  <text x="32" y="82" class="font" font-size="14" font-weight="500" fill="#0F2D29">Collaborating on TinyML, custom ESP32 PCBs, or squeezing LLMs onto 6GB VRAM.</text>
+  <text x="32" y="54" class="font" font-size="24" font-weight="800" fill="#14171D">Build something real from prototype to production.</text>
+  <text x="32" y="82" class="font" font-size="14" font-weight="500" fill="#0F2D29">Open to SWE / AI engineering roles, CAE tooling, and embedded collaborations.</text>
 
   <rect x="652" y="42" width="216" height="44" rx="22" fill="#14171D"/>
   <text x="760" y="69" text-anchor="middle" class="mono" font-size="12.5" font-weight="700" fill="#2DD4BF">kingagambir@gmail.com →</text>

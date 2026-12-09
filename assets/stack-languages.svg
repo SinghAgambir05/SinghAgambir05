@@ -2,7 +2,6 @@
   <defs>
     <style>
       .font { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
-      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
       @keyframes glowTile { 0%, 100% { opacity: 0.85; } 50% { opacity: 1; } }
       .tile { animation: glowTile 3s ease-in-out infinite; }
     </style>
@@ -10,38 +9,36 @@
   <rect width="215" height="205" rx="14" fill="#1B1F27" stroke="#2D333B"/>
   <text x="20" y="34" class="font" font-size="13.5" font-weight="700" fill="#F0F6FC">Languages</text>
 
-  <!-- Tile 1: C -->
+  <!-- C -->
   <rect x="20" y="54" width="50" height="50" rx="10" fill="#252B36" class="tile"/>
   <polygon points="45,65 57,72 57,86 45,93 33,86 33,72" fill="#2DD4BF" fill-opacity="0.2" stroke="#2DD4BF" stroke-width="1.8"/>
   <text x="45" y="83" text-anchor="middle" class="font" font-size="12" font-weight="800" fill="#2DD4BF">C</text>
 
-  <!-- Tile 2: C++ -->
+  <!-- C++ -->
   <rect x="82" y="54" width="50" height="50" rx="10" fill="#252B36" class="tile"/>
   <polygon points="107,65 119,72 119,86 107,93 95,86 95,72" fill="#38BDF8" fill-opacity="0.2" stroke="#38BDF8" stroke-width="1.8"/>
   <text x="107" y="82" text-anchor="middle" class="font" font-size="10" font-weight="800" fill="#38BDF8">C++</text>
 
-  <!-- Tile 3: Java -->
+  <!-- Java -->
   <rect x="144" y="54" width="50" height="50" rx="10" fill="#252B36" class="tile"/>
   <path d="M161 77 H177 V85 C177 89 173 91 169 91 C165 91 161 89 161 85 Z" stroke="#F5B942" stroke-width="1.8"/>
   <path d="M177 79 H180 C182 79 182 84 180 84 H177" stroke="#F5B942" stroke-width="1.6"/>
   <path d="M166 72 C166 69 168 69 168 67 M172 72 C172 69 174 69 174 67" stroke="#F5B942" stroke-width="1.6" stroke-linecap="round"/>
 
-  <!-- Tile 4: Python -->
+  <!-- Python -->
   <rect x="20" y="116" width="50" height="50" rx="10" fill="#252B36" class="tile"/>
   <rect x="36" y="129" width="12" height="10" rx="3" fill="#38BDF8"/>
   <rect x="42" y="142" width="12" height="10" rx="3" fill="#F5B942"/>
   <circle cx="40" cy="133" r="1.3" fill="#1B1F27"/>
   <circle cx="50" cy="148" r="1.3" fill="#1B1F27"/>
 
-  <!-- Tile 5: Verilog / HDL -->
+  <!-- TypeScript -->
   <rect x="82" y="116" width="50" height="50" rx="10" fill="#252B36" class="tile"/>
-  <path d="M97 133 H105 C111 133 115 137 115 141 C115 145 111 149 105 149 H97 Z" stroke="#A78BFA" stroke-width="1.8"/>
-  <line x1="92" y1="137" x2="97" y2="137" stroke="#A78BFA" stroke-width="1.6"/>
-  <line x1="92" y1="145" x2="97" y2="145" stroke="#A78BFA" stroke-width="1.6"/>
-  <line x1="115" y1="141" x2="122" y2="141" stroke="#A78BFA" stroke-width="1.6"/>
+  <rect x="94" y="128" width="26" height="26" rx="5" fill="#38BDF8"/>
+  <text x="107" y="145" text-anchor="middle" class="font" font-size="11.5" font-weight="800" fill="#14171D">TS</text>
 
-  <!-- Tile 6: Bash / CLI -->
+  <!-- C# -->
   <rect x="144" y="116" width="50" height="50" rx="10" fill="#252B36" class="tile"/>
-  <path d="M159 135 L166 141 L159 147" stroke="#2DD4BF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <line x1="169" y1="147" x2="179" y2="147" stroke="#8B949E" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="169,127 181,134 181,148 169,155 157,148 157,134" fill="#A78BFA" fill-opacity="0.2" stroke="#A78BFA" stroke-width="1.8"/>
+  <text x="169" y="145" text-anchor="middle" class="font" font-size="11" font-weight="800" fill="#A78BFA">C#</text>
 </svg>

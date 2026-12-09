@@ -1,0 +1,17 @@
+<svg width="900" height="112" viewBox="0 0 900 112" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes nudge4 { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(5px); } }
+      .arrow { animation: nudge4 2s ease-in-out infinite 0.9s; }
+    </style>
+  </defs>
+  <rect width="900" height="112" rx="14" fill="#1B1F27" stroke="#2D333B"/>
+  <text x="28" y="48" class="font" font-size="21" font-weight="800" fill="#F0F6FC">PulseNotch &amp; Agent Nexus — Windows Desktop Utilities</text>
+  <text x="28" y="74" class="mono" font-size="12.5" fill="#8B949E">C# · .NET 8 · WebView2 · React · Dynamic-Island Notch &amp; Cross-Tool AI Context Tray</text>
+
+  <g class="arrow">
+    <path d="M852 72 H868 M862 66 L868 72 L862 78" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

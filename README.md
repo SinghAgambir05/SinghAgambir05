@@ -1,11 +1,11 @@
 <div align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Agambir Singh Jammu — Local AI & Embedded Hardware" />
+  <img src="./assets/hero.svg" width="100%" alt="Agambir Singh Jammu — Agentic AI, CAE Tooling & Full-Stack Systems" />
   <br/><br/>
   <a href="#who-i-am">Who I am</a> ·
   <a href="#what-i-build">What I build</a> ·
   <a href="#stack">Stack</a> ·
   <a href="#selected-work">Selected work</a> ·
-  <a href="#papers--presentations">Research</a> ·
+  <a href="#experience--research">Experience &amp; Research</a> ·
   <a href="#github-activity">Activity</a>
 </div>
 
@@ -13,15 +13,15 @@
 
 ### Who I am
 
-I'm **Agambir Singh Jammu**, a CSE (AI & ML) undergraduate at **SRMIST Kattankulathur** building at the intersection of **offline-first AI** and **embedded hardware**. I care about systems that run locally under real constraints—whether that's squeezing an 8B reasoning model onto a 6GB VRAM GPU or designing a custom ESP32 PCB shield from scratch.
+I'm **Agambir Singh Jammu**, a B.Tech Computer Science Engineering student specializing in **AI & Machine Learning** at **SRM Institute of Science and Technology (SRMIST)**. I build **agentic AI systems, industry CAE tooling, web and desktop applications, and embedded IoT hardware**, taking projects from local prototypes to deployed products.
 
-Right now I'm building **Jarvis** (a 100% offline voice assistant), sharpening **C, C++, and Java** alongside a `scikit-learn` track, and working through a two-year electronics curriculum toward **TinyML and VLSI**.
+Right now I'm building **MeshMend** (an AI-assisted finite-element mesh healing app for **Renault Nissan Technology & Business Centre India**) alongside **PulseNotch** and **Agent Nexus** for Windows, and leading corporate initiatives as **Corporate Lead** at **HackerRank Campus Crew, SRMIST**.
 
 <table width="100%">
   <tr>
-    <td width="33.3%" align="center" style="border:none;"><img src="./assets/card-ai.svg" width="100%" alt="Local AI"/></td>
-    <td width="33.3%" align="center" style="border:none;"><img src="./assets/card-embedded.svg" width="100%" alt="Embedded"/></td>
-    <td width="33.3%" align="center" style="border:none;"><img src="./assets/card-edge.svg" width="100%" alt="Edge & VLSI"/></td>
+    <td width="33.3%" align="center" style="border:none;"><img src="./assets/card-agents.svg" width="100%" alt="Agentic AI"/></td>
+    <td width="33.3%" align="center" style="border:none;"><img src="./assets/card-cae.svg" width="100%" alt="CAE & Desktop"/></td>
+    <td width="33.3%" align="center" style="border:none;"><img src="./assets/card-fullstack.svg" width="100%" alt="Web & IoT"/></td>
   </tr>
 </table>
 
@@ -31,16 +31,16 @@ Right now I'm building **Jarvis** (a 100% offline voice assistant), sharpening *
 
 <table width="100%">
   <tr>
-    <td width="33.3%" align="center" style="border:none;"><img src="./assets/build-jarvis.svg" width="100%" alt="Jarvis AI"/></td>
-    <td width="33.3%" align="center" style="border:none;"><img src="./assets/build-iot.svg" width="100%" alt="IoT & Telemetry"/></td>
-    <td width="33.3%" align="center" style="border:none;"><img src="./assets/build-pcb.svg" width="100%" alt="Custom Hardware"/></td>
+    <td width="33.3%" align="center" style="border:none;"><img src="./assets/build-meshmend.svg" width="100%" alt="MeshMend CAE"/></td>
+    <td width="33.3%" align="center" style="border:none;"><img src="./assets/build-neo.svg" width="100%" alt="Neo & AI Agents"/></td>
+    <td width="33.3%" align="center" style="border:none;"><img src="./assets/build-desktop-iot.svg" width="100%" alt="Apps & Hardware"/></td>
   </tr>
 </table>
 
 <br/>
 
 <div align="center">
-  <img src="./assets/jarvis-pipeline.svg" width="100%" alt="Jarvis 100% Offline Voice Pipeline" />
+  <img src="./assets/neo-pipeline.svg" width="100%" alt="Neo Fully Local Personal AI Assistant Pipeline" />
 </div>
 
 ---
@@ -50,9 +50,9 @@ Right now I'm building **Jarvis** (a 100% offline voice assistant), sharpening *
 <table width="100%">
   <tr>
     <td width="25%" align="center" style="border:none;"><img src="./assets/stack-languages.svg" width="100%" alt="Languages"/></td>
-    <td width="25%" align="center" style="border:none;"><img src="./assets/stack-ai.svg" width="100%" alt="AI & Local ML"/></td>
-    <td width="25%" align="center" style="border:none;"><img src="./assets/stack-embedded.svg" width="100%" alt="Embedded & EDA"/></td>
-    <td width="25%" align="center" style="border:none;"><img src="./assets/stack-cloud.svg" width="100%" alt="Cloud & Tools"/></td>
+    <td width="25%" align="center" style="border:none;"><img src="./assets/stack-ai.svg" width="100%" alt="AI & Agents"/></td>
+    <td width="25%" align="center" style="border:none;"><img src="./assets/stack-web-desktop.svg" width="100%" alt="Web & Desktop"/></td>
+    <td width="25%" align="center" style="border:none;"><img src="./assets/stack-embedded-cae.svg" width="100%" alt="CAE, IoT & Data"/></td>
   </tr>
 </table>
 
@@ -60,23 +60,31 @@ Right now I'm building **Jarvis** (a 100% offline voice assistant), sharpening *
 
 ### Selected work
 
-<a href="https://github.com/SinghAgambir05"><img src="./assets/work-featured-1.svg" width="100%" alt="Jarvis — Offline Voice Assistant" /></a>
+<a href="https://github.com/SinghAgambir05"><img src="./assets/work-meshmend.svg" width="100%" alt="MeshMend — AI-Assisted FE Mesh Quality Correction" /></a>
 
-<a href="https://github.com/SinghAgambir05"><img src="./assets/work-featured-2.svg" width="100%" alt="AquaWatch & Custom ESP32 Shield" /></a>
+<a href="https://github.com/SinghAgambir05"><img src="./assets/work-neo.svg" width="100%" alt="Neo — Fully Local Personal AI Assistant" /></a>
+
+<a href="https://github.com/SinghAgambir05"><img src="./assets/work-cartsentry.svg" width="100%" alt="CartSentry — AI Abandoned-Cart Recovery Agent" /></a>
+
+<a href="https://github.com/SinghAgambir05"><img src="./assets/work-utilities.svg" width="100%" alt="PulseNotch & Agent Nexus — Windows Desktop Utilities" /></a>
+
+* **Autonomous Multi-Agent Town Simulation** (`Java`, `Local LLM`) — Java web app where local-LLM personas with independent goals and memory interact live in a simulated town.
+* **Web Builds — Anurja, Novotia & itstiya** (`React`, `Vite`, `Vercel`) — Built and deployed the Anurja app marketing site, the Novotia startup site, and a redesigned jewellery store.
+* **IoT Systems — AquaWatch & Smart E-Waste Sorter** (`ESP32`, `Firebase`, `EasyEDA`) — ESP32 sensing systems with Firebase dashboards and a custom PCB shield; co-authored IEEE-format papers.
 
 More of my code is on [GitHub](https://github.com/SinghAgambir05).
 
 ---
 
-### Papers & Presentations
+### Experience & Research
 
-| Title | Format | Focus |
+| Role / Deliverable | Organization / Venue | Highlights |
 | :--- | :--- | :--- |
-| **LLM-OS: Reimagining Resource Management for the AI Era** | Poster + Slide Deck | AIOS kernel architecture, hierarchical context memory, agent scheduling |
-| **AquaWatch** | IEEE Paper + Poster | Real-time IoT water quality telemetry |
-| **Smart E-Waste Sorting System** | IEEE Paper | Multi-sensor automated material classification |
-| **Smart Thermal Management** | Conference Poster | Closed-loop PWM thermal control |
-| **Temperature / Humidity Tracker** | Conference Poster | Cloud-connected environmental monitoring |
+| **Corporate Lead** | HackerRank Campus Crew, SRMIST · *Aug 2026 – Present* | Promoted from Technical Member; leads industry-facing initiatives for the campus coding community |
+| **Business Domain Intern** | EdvioniX · *Aug 2026 – Oct 2026* | Business domain operations and product workflow execution |
+| **AI/ML Intern** | Corizo · *Aug 2025 – Oct 2025* | Applied machine learning workflows and model experimentation |
+| **Contributor & Member** | NASSCOM · Directorate of Student Affairs (DSA), SRMIST | Industry use-case contributor and campus student affairs member |
+| **LLM-OS: Reimagining Resource Management for the AI Era** | Academic Poster + Slide Deck · *Team of 3* | AIOS kernel architecture, virtual-context memory management, and agent scheduling |
 
 ---
 
@@ -105,7 +113,7 @@ More of my code is on [GitHub](https://github.com/SinghAgambir05).
 
 ### Work with me
 
-<a href="mailto:kingagambir@gmail.com"><img src="./assets/cta-banner.svg" width="100%" alt="Build something real on the edge — kingagambir@gmail.com" /></a>
+<a href="mailto:kingagambir@gmail.com"><img src="./assets/cta-banner.svg" width="100%" alt="Build something real from prototype to production — kingagambir@gmail.com" /></a>
 
 <div align="center">
   <br/>

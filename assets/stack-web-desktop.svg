@@ -1,0 +1,41 @@
+<svg width="215" height="205" viewBox="0 0 215 205" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect width="215" height="205" rx="14" fill="#1B1F27" stroke="#2D333B"/>
+  <text x="20" y="34" class="font" font-size="13.5" font-weight="700" fill="#F0F6FC">Web &amp; Desktop</text>
+
+  <!-- React -->
+  <rect x="20" y="54" width="50" height="50" rx="10" fill="#252B36"/>
+  <circle cx="45" cy="79" r="2.5" fill="#38BDF8"/>
+  <ellipse cx="45" cy="79" rx="13" ry="5" stroke="#38BDF8" stroke-width="1.5"/>
+  <ellipse cx="45" cy="79" rx="13" ry="5" transform="rotate(60 45 79)" stroke="#38BDF8" stroke-width="1.5"/>
+  <ellipse cx="45" cy="79" rx="13" ry="5" transform="rotate(120 45 79)" stroke="#38BDF8" stroke-width="1.5"/>
+
+  <!-- Next.js -->
+  <rect x="82" y="54" width="50" height="50" rx="10" fill="#252B36"/>
+  <circle cx="107" cy="79" r="12" stroke="#F0F6FC" stroke-width="1.8"/>
+  <path d="M102 85 V73 L113 87" stroke="#F0F6FC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Vite -->
+  <rect x="144" y="54" width="50" height="50" rx="10" fill="#252B36"/>
+  <polygon points="159,69 179,69 169,90" stroke="#F5B942" stroke-width="1.8" fill="none"/>
+  <path d="M170 69 L166 79 H172 L168 88" stroke="#A78BFA" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Electron -->
+  <rect x="20" y="116" width="50" height="50" rx="10" fill="#252B36"/>
+  <circle cx="45" cy="141" r="11" stroke="#2DD4BF" stroke-width="1.6"/>
+  <circle cx="45" cy="141" r="3" fill="#2DD4BF"/>
+  <circle cx="45" cy="130" r="2" fill="#2DD4BF"/>
+
+  <!-- .NET 8 / WebView2 -->
+  <rect x="82" y="116" width="50" height="50" rx="10" fill="#252B36"/>
+  <rect x="93" y="128" width="28" height="26" rx="5" fill="#A78BFA" fill-opacity="0.2" stroke="#A78BFA" stroke-width="1.6"/>
+  <text x="107" y="145" text-anchor="middle" class="font" font-size="9.5" font-weight="800" fill="#A78BFA">.NET</text>
+
+  <!-- Vercel -->
+  <rect x="144" y="116" width="50" height="50" rx="10" fill="#252B36"/>
+  <polygon points="169,130 180,150 158,150" fill="#F0F6FC"/>
+</svg>

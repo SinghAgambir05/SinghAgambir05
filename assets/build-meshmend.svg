@@ -1,0 +1,42 @@
+<svg width="285" height="230" viewBox="0 0 285 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      @keyframes healCell {
+        0%, 35% { fill: #F59E0B; fill-opacity: 0.45; stroke: #F5B942; }
+        55%, 100% { fill: #2DD4BF; fill-opacity: 0.28; stroke: #2DD4BF; }
+      }
+      @keyframes scanBeam {
+        0% { transform: translateX(0px); opacity: 0; }
+        20% { opacity: 1; }
+        80% { opacity: 1; }
+        100% { transform: translateX(132px); opacity: 0; }
+      }
+      .defect { animation: healCell 3.6s ease-in-out infinite; }
+      .beam { animation: scanBeam 3.6s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect width="285" height="230" rx="14" fill="#1B1F27" stroke="#2D333B"/>
+
+  <!-- Quad-Mesh Grid -->
+  <g stroke="#30363D" stroke-width="1.5">
+    <rect x="76" y="34" width="44" height="32" fill="#252B36"/>
+    <rect x="120" y="34" width="44" height="32" fill="#252B36"/>
+    <rect x="164" y="34" width="44" height="32" fill="#252B36"/>
+
+    <rect x="76" y="66" width="44" height="32" fill="#252B36"/>
+    <rect x="120" y="66" width="44" height="32" class="defect"/>
+    <rect x="164" y="66" width="44" height="32" fill="#252B36"/>
+
+    <rect x="76" y="98" width="44" height="32" fill="#252B36"/>
+    <rect x="120" y="98" width="44" height="32" fill="#252B36"/>
+    <rect x="164" y="98" width="44" height="32" fill="#252B36"/>
+  </g>
+
+  <!-- Healing Laser Scan Line -->
+  <line x1="76" y1="28" x2="76" y2="136" stroke="#2DD4BF" stroke-width="2.2" class="beam"/>
+
+  <text x="22" y="176" class="font" font-size="20" font-weight="800" fill="#F0F6FC">MeshMend CAE</text>
+  <text x="22" y="198" class="font" font-size="12.5" font-weight="500" fill="#8B949E">RNTBCI · ANSA quad-mesh AI healing</text>
+</svg>

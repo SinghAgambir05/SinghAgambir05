@@ -1,0 +1,33 @@
+<svg width="285" height="230" viewBox="0 0 285 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      @keyframes layer1 { 0%, 30% { fill: #2DD4BF; } 35%, 100% { fill: #252B36; } }
+      @keyframes layer2 { 0%, 33% { fill: #252B36; } 35%, 63% { fill: #2DD4BF; } 68%, 100% { fill: #252B36; } }
+      @keyframes layer3 { 0%, 66% { fill: #252B36; } 68%, 96% { fill: #2DD4BF; } 100% { fill: #252B36; } }
+      @keyframes txt1 { 0%, 30% { fill: #14171D; } 35%, 100% { fill: #C9D1D9; } }
+      @keyframes txt2 { 0%, 33% { fill: #C9D1D9; } 35%, 63% { fill: #14171D; } 68%, 100% { fill: #C9D1D9; } }
+      @keyframes txt3 { 0%, 66% { fill: #C9D1D9; } 68%, 96% { fill: #14171D; } 100% { fill: #C9D1D9; } }
+      .l1 { animation: layer1 4.5s ease-in-out infinite; }
+      .l2 { animation: layer2 4.5s ease-in-out infinite; }
+      .l3 { animation: layer3 4.5s ease-in-out infinite; }
+      .t1 { animation: txt1 4.5s ease-in-out infinite; }
+      .t2 { animation: txt2 4.5s ease-in-out infinite; }
+      .t3 { animation: txt3 4.5s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect width="285" height="230" rx="14" fill="#1B1F27" stroke="#2D333B"/>
+
+  <rect x="28" y="34" width="229" height="26" rx="6" class="l1"/>
+  <text x="42" y="51" class="font t1" font-size="12" font-weight="700">PulseNotch &amp; Agent Nexus (.NET 8)</text>
+
+  <rect x="28" y="68" width="229" height="26" rx="6" class="l2"/>
+  <text x="42" y="85" class="font t2" font-size="12" font-weight="700">Anurja · Novotia · itstiya (Next/React)</text>
+
+  <rect x="28" y="102" width="229" height="26" rx="6" class="l3"/>
+  <text x="42" y="119" class="font t3" font-size="12" font-weight="700">AquaWatch &amp; E-Waste PCB (ESP32)</text>
+
+  <text x="22" y="176" class="font" font-size="20" font-weight="800" fill="#F0F6FC">Apps &amp; Hardware</text>
+  <text x="22" y="198" class="font" font-size="12.5" font-weight="500" fill="#8B949E">Windows utilities, web apps &amp; PCBs</text>
+</svg>

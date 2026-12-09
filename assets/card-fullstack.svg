@@ -1,0 +1,25 @@
+<svg width="285" height="230" viewBox="0 0 285 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      @keyframes spinSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes ping { 0%, 100% { r: 4; opacity: 1; } 50% { r: 7; opacity: 0.35; } }
+      .orbit { transform-origin: 142.5px 72px; animation: spinSlow 10s linear infinite; }
+      .blip { animation: ping 2s ease-in-out infinite; }
+    </style>
+  </defs>
+  <rect width="285" height="230" rx="14" fill="#1B1F27" stroke="#2D333B"/>
+  <rect x="196" y="16" width="73" height="24" rx="12" fill="#F0F6FC"/>
+  <text x="232.5" y="32" text-anchor="middle" class="font" font-size="11" font-weight="700" fill="#14171D">Shipped</text>
+
+  <circle cx="142.5" cy="72" r="44" stroke="#30363D" stroke-dasharray="3 5"/>
+  <circle cx="142.5" cy="72" r="26" stroke="#30363D" stroke-dasharray="3 5"/>
+  <path d="M142.5 62 V82 M132.5 72 H152.5" stroke="#8B949E" stroke-width="2" stroke-linecap="round"/>
+  <g class="orbit">
+    <circle cx="142.5" cy="28" r="4" fill="#2DD4BF" class="blip"/>
+  </g>
+
+  <text x="22" y="156" class="font" font-size="23" font-weight="800" fill="#F0F6FC">Web &amp; IoT</text>
+  <text x="22" y="180" class="font" font-size="13" font-weight="500" fill="#8B949E">Next.js/Vercel apps, ESP32 sensors</text>
+  <text x="22" y="198" class="font" font-size="13" font-weight="500" fill="#8B949E">&amp; custom EasyEDA PCB shields.</text>
+</svg>
