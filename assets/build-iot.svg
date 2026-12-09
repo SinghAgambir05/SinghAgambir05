@@ -1,0 +1,37 @@
+<svg width="285" height="230" viewBox="0 0 285 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      @keyframes packet {
+        0% { transform: translateX(0px); opacity: 0; }
+        15% { opacity: 1; }
+        85% { opacity: 1; }
+        100% { transform: translateX(110px); opacity: 0; }
+      }
+      @keyframes led { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+      .pkt1 { animation: packet 2.2s linear infinite; }
+      .pkt2 { animation: packet 2.2s linear infinite 1.1s; }
+      .led { animation: led 1.2s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect width="285" height="230" rx="14" fill="#1B1F27" stroke="#2D333B"/>
+
+  <rect x="34" y="40" width="48" height="78" rx="8" fill="#252B36" stroke="#30363D" stroke-width="1.5"/>
+  <rect x="44" y="52" width="28" height="18" rx="3" fill="#14171D"/>
+  <line x1="48" y1="58" x2="68" y2="58" stroke="#484F58" stroke-width="2" stroke-linecap="round"/>
+  <line x1="48" y1="64" x2="62" y2="64" stroke="#484F58" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="58" cy="96" r="5" fill="#2DD4BF" class="led"/>
+
+  <line x1="82" y1="79" x2="245" y2="79" stroke="#30363D" stroke-width="3" stroke-linecap="round"/>
+
+  <rect x="118" y="65" width="28" height="28" rx="7" fill="#2DD4BF" fill-opacity="0.2" stroke="#2DD4BF" stroke-width="1.5"/>
+  <rect x="168" y="65" width="28" height="28" rx="7" fill="#252B36" stroke="#30363D" stroke-width="1.5"/>
+  <rect x="218" y="65" width="28" height="28" rx="7" fill="#252B36" stroke="#30363D" stroke-width="1.5"/>
+
+  <circle cx="96" cy="79" r="4.5" fill="#2DD4BF" class="pkt1"/>
+  <circle cx="96" cy="79" r="4.5" fill="#F5B942" class="pkt2"/>
+
+  <text x="22" y="176" class="font" font-size="20" font-weight="800" fill="#F0F6FC">IoT &amp; Telemetry</text>
+  <text x="22" y="198" class="font" font-size="12.5" font-weight="500" fill="#8B949E">AquaWatch, E-Waste Sorter, Cloud</text>
+</svg>

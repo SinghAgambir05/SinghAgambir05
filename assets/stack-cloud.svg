@@ -1,0 +1,43 @@
+<svg width="215" height="205" viewBox="0 0 215 205" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect width="215" height="205" rx="14" fill="#1B1F27" stroke="#2D333B"/>
+  <text x="20" y="34" class="font" font-size="13.5" font-weight="700" fill="#F0F6FC">Cloud &amp; Tools</text>
+
+  <!-- Tile 1: Firebase -->
+  <rect x="20" y="54" width="50" height="50" rx="10" fill="#252B36"/>
+  <polygon points="38,89 42,68 47,76 52,71 54,89 45,93" fill="#F5B942"/>
+
+  <!-- Tile 2: AWS -->
+  <rect x="82" y="54" width="50" height="50" rx="10" fill="#252B36"/>
+  <text x="107" y="79" text-anchor="middle" class="font" font-size="11" font-weight="800" fill="#F0F6FC">aws</text>
+  <path d="M97 84 C103 88 111 88 117 84" stroke="#F5B942" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Tile 3: Linux -->
+  <rect x="144" y="54" width="50" height="50" rx="10" fill="#252B36"/>
+  <path d="M169 68 C164 68 161 74 161 81 C161 87 164 90 169 90 C174 90 177 87 177 81 C177 74 174 68 169 68 Z" stroke="#F0F6FC" stroke-width="1.8"/>
+  <polygon points="166,77 172,77 169,81" fill="#F5B942"/>
+
+  <!-- Tile 4: Git -->
+  <rect x="20" y="116" width="50" height="50" rx="10" fill="#252B36"/>
+  <circle cx="40" cy="134" r="3" fill="#F97316"/>
+  <circle cx="40" cy="148" r="3" fill="#F97316"/>
+  <circle cx="51" cy="141" r="3" fill="#F97316"/>
+  <line x1="40" y1="137" x2="40" y2="145" stroke="#F97316" stroke-width="2"/>
+  <path d="M40 137 C45 137 48 139 51 141" stroke="#F97316" stroke-width="2"/>
+
+  <!-- Tile 5: VS Code -->
+  <rect x="82" y="116" width="50" height="50" rx="10" fill="#252B36"/>
+  <path d="M98 136 L112 148 L116 146 V136 L112 134 L98 146" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Tile 6: Docker -->
+  <rect x="144" y="116" width="50" height="50" rx="10" fill="#252B36"/>
+  <rect x="160" y="138" width="5" height="5" fill="#38BDF8"/>
+  <rect x="166" y="138" width="5" height="5" fill="#38BDF8"/>
+  <rect x="172" y="138" width="5" height="5" fill="#38BDF8"/>
+  <rect x="166" y="132" width="5" height="5" fill="#38BDF8"/>
+  <path d="M158 145 H180 C179 149 175 151 168 151 C162 151 159 149 158 145 Z" fill="#38BDF8"/>
+</svg>

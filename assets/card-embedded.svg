@@ -1,0 +1,22 @@
+<svg width="285" height="230" viewBox="0 0 285 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      @keyframes dash {
+        0% { stroke-dashoffset: 320; }
+        100% { stroke-dashoffset: 0; }
+      }
+      .wave { stroke-dasharray: 320; animation: dash 2.8s linear infinite; }
+    </style>
+  </defs>
+  <rect width="285" height="230" rx="14" fill="#2DD4BF"/>
+  <rect x="200" y="16" width="69" height="24" rx="12" fill="#14171D"/>
+  <text x="234.5" y="32" text-anchor="middle" class="font" font-size="11" font-weight="600" fill="#2DD4BF">In build</text>
+
+  <path d="M22 72 H68 L80 42 L94 98 L108 58 L120 72 H166 L178 36 L192 94 L204 72 H263" stroke="#14171D" stroke-opacity="0.2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M22 72 H68 L80 42 L94 98 L108 58 L120 72 H166 L178 36 L192 94 L204 72 H263" stroke="#14171D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" class="wave"/>
+
+  <text x="22" y="156" class="font" font-size="24" font-weight="800" fill="#14171D">Embedded</text>
+  <text x="22" y="180" class="font" font-size="13" font-weight="500" fill="#0F2D29">ESP32 hardware, custom EasyEDA</text>
+  <text x="22" y="198" class="font" font-size="13" font-weight="500" fill="#0F2D29">shields &amp; real-time IoT telemetry.</text>
+</svg>

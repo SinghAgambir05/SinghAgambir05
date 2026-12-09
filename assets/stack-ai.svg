@@ -1,0 +1,45 @@
+<svg width="215" height="205" viewBox="0 0 215 205" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect width="215" height="205" rx="14" fill="#1B1F27" stroke="#2D333B"/>
+  <text x="20" y="34" class="font" font-size="13.5" font-weight="700" fill="#F0F6FC">AI &amp; Local ML</text>
+
+  <!-- Tile 1: Ollama -->
+  <rect x="20" y="54" width="50" height="50" rx="10" fill="#252B36"/>
+  <circle cx="45" cy="79" r="11" stroke="#F0F6FC" stroke-width="2"/>
+  <circle cx="41.5" cy="77" r="1.6" fill="#F0F6FC"/>
+  <circle cx="48.5" cy="77" r="1.6" fill="#F0F6FC"/>
+  <path d="M41 69 L39 64 M49 69 L51 64" stroke="#F0F6FC" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Tile 2: faster-whisper -->
+  <rect x="82" y="54" width="50" height="50" rx="10" fill="#252B36"/>
+  <line x1="97" y1="75" x2="97" y2="83" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="102" y1="69" x2="102" y2="89" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="107" y1="72" x2="107" y2="86" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="112" y1="67" x2="112" y2="91" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="117" y1="75" x2="117" y2="83" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round"/>
+
+  <!-- Tile 3: ChromaDB -->
+  <rect x="144" y="54" width="50" height="50" rx="10" fill="#252B36"/>
+  <ellipse cx="165" cy="79" rx="8" ry="11" fill="#F5B942" fill-opacity="0.85"/>
+  <ellipse cx="173" cy="79" rx="8" ry="11" fill="#38BDF8" fill-opacity="0.85"/>
+
+  <!-- Tile 4: scikit-learn -->
+  <rect x="20" y="116" width="50" height="50" rx="10" fill="#252B36"/>
+  <circle cx="38" cy="146" r="4" fill="#F5B942"/>
+  <circle cx="48" cy="135" r="5.5" fill="#38BDF8"/>
+  <circle cx="53" cy="147" r="3.5" fill="#2DD4BF"/>
+
+  <!-- Tile 5: Piper TTS -->
+  <rect x="82" y="116" width="50" height="50" rx="10" fill="#252B36"/>
+  <polygon points="96,137 102,137 108,131 108,151 102,145 96,145" fill="#2DD4BF"/>
+  <path d="M113 136 C116 139 116 143 113 146" stroke="#2DD4BF" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Tile 6: TinyML -->
+  <rect x="144" y="116" width="50" height="50" rx="10" fill="#252B36"/>
+  <rect x="160" y="132" width="18" height="18" rx="4" stroke="#A78BFA" stroke-width="1.8"/>
+  <circle cx="169" cy="141" r="3" fill="#2DD4BF"/>
+</svg>
